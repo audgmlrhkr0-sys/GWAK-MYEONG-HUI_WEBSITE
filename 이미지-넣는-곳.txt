@@ -1,0 +1,38 @@
+전시 이미지는 index.html 이 있는 HOME 폴더 바로 안에 둡니다.
+(하위 폴더를 만들지 않아도 됩니다.)
+
+[ Pandemic: dystopia ]
+  8-7.jpg           ← 포스터
+  8-1.jpg … 8-6.jpg ← VIEW
+
+[ Le Vide: 존재하지 않는 세계 ]
+  1-1.jpg             ← 포스터
+  1-2.jpg … 1-8.jpg   ← VIEW (전시 전경, 1-9는 사용 안 함)
+  1-11.jpg, 1-12.jpg  ← VIEW (캡션 없음)
+
+[ Little Nightmares ]
+  2-1.jpg           ← 포스터
+  2-2.jpg … 2-18.jpg ← VIEW (전시 전경, 캡션은 2-2 아래 한 번만)
+
+[ 404: Lost Connection ]
+  3-1.png  ← 포스터
+  3-2.JPG … 3-4.JPG, 3-6.JPG, 3-8.JPG, 3-11.JPG, 3-12.JPG  ← VIEW
+  3-5.png, 3-7.png, 3-9.png, 3-10.png  ← VIEW (CR2 대신 PNG로 저장)
+
+[ Mobility – Smart Young Art ]
+  4-1.jpg     ← 포스터
+  4-2.jpg, 4-3.jpg, 4-5.jpg, 4-6.jpg ← VIEW (캡션 없음, 4-4 미사용)
+
+[ 相見 ]
+  5-1.png     ← 포스터
+  5-2.jpg … 5-5.jpg ← VIEW (캡션 없음)
+
+[ A Moment: 마주하는 순간에 대하여 ]
+  6-1.jpg     ← 포스터
+  6-2.jpg … 6-6.jpg ← VIEW (캡션은 6-2 아래 한 번만: ??의 우물, 장지에 채색, 가변설치, 2024)
+
+[ ART FINE THANK YOU ]
+  7-1.jpg   ← 포스터
+  7-2.jpg, 7-3.jpg ← VIEW (캡션은 7-2 아래 한 번만: 유메닛키, 순지에 채색, 가변설치, 2023)
+
+※ VS Code에서 HOME 폴더를 연 뒤 Live Server로 여세요.

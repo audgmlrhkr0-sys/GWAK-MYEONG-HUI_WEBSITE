@@ -1,0 +1,1394 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GWAK MYEONG HUI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+KR:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="app" data-app>
+      <!-- Landing: HOME — initial screen, name only → menu -->
+      <article
+        class="page page--landing is-active"
+        id="landing"
+        data-page="landing"
+        data-landing
+        aria-label="Entry"
+      >
+        <div class="landing__inner">
+          <button
+            type="button"
+            class="name-mark"
+            id="nameTrigger"
+            aria-expanded="false"
+            aria-controls="primaryNav"
+          >
+            <span class="name-mark__text">GWAK MYEONG HUI</span>
+          </button>
+
+          <nav
+            class="primary-nav"
+            id="primaryNav"
+            aria-label="Primary"
+            hidden
+            data-primary-nav
+          >
+            <ul class="primary-nav__list">
+              <li class="primary-nav__item" style="--stagger: 0">
+                <a class="primary-nav__link" href="#landing" data-page-link data-page="landing">HOME</a>
+              </li>
+              <li class="primary-nav__item" style="--stagger: 1">
+                <a class="primary-nav__link" href="#exhibitions" data-page-link data-page="exhibitions"
+                  >EXHIBITIONS</a
+                >
+              </li>
+              <li class="primary-nav__item" style="--stagger: 2">
+                <a class="primary-nav__link" href="#cv" data-page-link data-page="cv">CV</a>
+              </li>
+              <li class="primary-nav__item" style="--stagger: 3">
+                <a class="primary-nav__link" href="#contact" data-page-link data-page="contact">CONTACT</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </article>
+
+      <!-- EXHIBITIONS -->
+      <article
+        class="page page--sub"
+        id="exhibitions"
+        data-page="exhibitions"
+        hidden
+        aria-labelledby="exhibitions-label"
+      >
+        <nav class="page-top" aria-label="Site">
+          <a class="page-top__link" href="#landing" data-page-link data-page="landing">HOME</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a
+            class="page-top__link is-current"
+            href="#exhibitions"
+            data-page-link
+            data-page="exhibitions"
+            aria-current="page"
+            >EXHIBITIONS</a
+          >
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#cv" data-page-link data-page="cv">CV</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#contact" data-page-link data-page="contact">CONTACT</a>
+        </nav>
+        <div class="page__body page__body--ex">
+          <p class="page__label" id="exhibitions-label">EXHIBITIONS</p>
+          <ul class="ex-grid" role="list">
+            <li class="ex-grid__item">
+              <a
+                class="ex-card"
+                href="#exhibition-le-vide"
+                data-page-link
+                data-page="exhibition-le-vide"
+                ><span class="ex-card__title">Le Vide: 존재하지 않는 세계</span></a
+              >
+            </li>
+            <li class="ex-grid__item">
+              <a
+                class="ex-card"
+                href="#exhibition-little-nightmares"
+                data-page-link
+                data-page="exhibition-little-nightmares"
+                ><span class="ex-card__title">Little Nightmares</span></a
+              >
+            </li>
+            <li class="ex-grid__item">
+              <a
+                class="ex-card"
+                href="#exhibition-lost-connection"
+                data-page-link
+                data-page="exhibition-lost-connection"
+                ><span class="ex-card__title">404: Lost Connection</span></a
+              >
+            </li>
+            <li class="ex-grid__item">
+              <a
+                class="ex-card"
+                href="#exhibition-mobility"
+                data-page-link
+                data-page="exhibition-mobility"
+                ><span class="ex-card__title">Mobility - Smart Young Art</span></a
+              >
+            </li>
+            <li class="ex-grid__item">
+              <a
+                class="ex-card"
+                href="#exhibition-xiang-jian"
+                data-page-link
+                data-page="exhibition-xiang-jian"
+                ><span class="ex-card__title" lang="zh-Hans">相見</span></a
+              >
+            </li>
+            <li class="ex-grid__item">
+              <a
+                class="ex-card"
+                href="#exhibition-a-moment"
+                data-page-link
+                data-page="exhibition-a-moment"
+                ><span class="ex-card__title">A Moment: 마주하는 순간에 대하여</span></a
+              >
+            </li>
+            <li class="ex-grid__item">
+              <a
+                class="ex-card"
+                href="#exhibition-art-fine-thank-you"
+                data-page-link
+                data-page="exhibition-art-fine-thank-you"
+                ><span class="ex-card__title">ART FINE THANK YOU</span></a
+              >
+            </li>
+            <li class="ex-grid__item">
+              <a
+                class="ex-card"
+                href="#exhibition-pandemic-dystopia"
+                data-page-link
+                data-page="exhibition-pandemic-dystopia"
+                ><span class="ex-card__title">Pandemic: dystopia</span></a
+              >
+            </li>
+          </ul>
+          <p class="page__return">
+            <a
+              class="home-back"
+              href="#landing"
+              data-page-link
+              data-page="landing"
+              aria-label="Back to home"
+              >← BACK TO HOME</a
+            >
+          </p>
+        </div>
+        <footer class="page-foot">
+          <p class="page-foot__line">© <span data-year></span> GWAK MYEONG HUI</p>
+        </footer>
+      </article>
+
+      <!-- Exhibition detail pages -->
+      <article
+        class="page page--sub page--ex-detail"
+        id="exhibition-le-vide"
+        data-page="exhibition-le-vide"
+        hidden
+        aria-labelledby="ex-title-le-vide"
+      >
+        <nav class="page-top" aria-label="Site">
+          <a class="page-top__link" href="#landing" data-page-link data-page="landing">HOME</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a
+            class="page-top__link is-current"
+            href="#exhibitions"
+            data-page-link
+            data-page="exhibitions"
+            aria-current="page"
+            >EXHIBITIONS</a
+          >
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#cv" data-page-link data-page="cv">CV</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#contact" data-page-link data-page="contact">CONTACT</a>
+        </nav>
+        <div class="page__body page__body--ex-detail page__body--ex-detail--wide">
+          <p class="page__label">EXHIBITION</p>
+          <h1 class="ex-detail__title" id="ex-title-le-vide" lang="ko">Le Vide: 존재하지 않는 세계</h1>
+
+          <div class="ex-detail__content ex-detail__stack" lang="ko">
+            <!-- Poster: 1-1.jpg (same folder as index.html) -->
+            <section class="ex-block" aria-labelledby="le-vide-poster">
+              <h2 class="ex-block__label" id="le-vide-poster">POSTER</h2>
+              <div class="ex-poster ex-poster--trim-sides ex-poster--compact-trim">
+                <img
+                  src="1-1.jpg"
+                  alt="Le Vide: 존재하지 않는 세계 — 포스터"
+                  loading="eager"
+                  decoding="async"
+                />
+              </div>
+            </section>
+
+            <!-- View: 1-2 … 1-8 (1-9 제외), 1-11·1-12 — 전시 전경 (11·12 캡션 없음) -->
+            <section class="ex-block" aria-labelledby="le-vide-view">
+              <h2 class="ex-block__label" id="le-vide-view">VIEW</h2>
+              <ul class="ex-view">
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img
+                      src="1-2.jpg"
+                      alt="想像의 세계, 장지에 채색, 112x435cm"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption class="ex-view__caption">想像의 세계, 장지에 채색, 112x435cm</figcaption>
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img
+                      src="1-3.jpg"
+                      alt="想像의 세계, 장지에 채색, 112x435cm"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption class="ex-view__caption">想像의 세계, 장지에 채색, 112x435cm</figcaption>
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img
+                      src="1-4.jpg"
+                      alt="ending, 장지에 채색, 가변설치, 2023"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption class="ex-view__caption">ending, 장지에 채색, 가변설치, 2023</figcaption>
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img
+                      src="1-5.jpg"
+                      alt="ending, 장지에 채색, 가변설치, 2023"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption class="ex-view__caption">ending, 장지에 채색, 가변설치, 2023</figcaption>
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img
+                      src="1-6.jpg"
+                      alt="ending, 장지에 채색, 가변설치, 2023"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption class="ex-view__caption">ending, 장지에 채색, 가변설치, 2023</figcaption>
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img
+                      src="1-7.jpg"
+                      alt="종이열쇠, 장지에 채색, 80x80cm, 2023"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption class="ex-view__caption">종이열쇠, 장지에 채색, 80x80cm, 2023</figcaption>
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img
+                      src="1-8.jpg"
+                      alt="종이열쇠, 장지에 채색, 80x80cm, 2023"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption class="ex-view__caption">종이열쇠, 장지에 채색, 80x80cm, 2023</figcaption>
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img
+                      src="1-11.jpg"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img
+                      src="1-12.jpg"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </figure>
+                </li>
+              </ul>
+            </section>
+
+            <!-- 홍보 / 링크 -->
+            <section class="ex-block" aria-labelledby="le-vide-press">
+              <h2 class="ex-block__label" id="le-vide-press">PRESS &amp; LINKS</h2>
+              <ul class="ex-press">
+                <li class="ex-press__item">
+                  <span class="ex-press__type" lang="ko">웹사이트</span>
+                  <a
+                    class="ex-press__link"
+                    href="https://neolook.com/archives/20231003e"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    lang="ko"
+                    >네오룩</a
+                  >
+                </li>
+              </ul>
+            </section>
+          </div>
+
+          <p class="page__return">
+            <a class="home-back" href="#exhibitions" data-page-link data-page="exhibitions">← EXHIBITIONS</a>
+          </p>
+        </div>
+        <footer class="page-foot">
+          <p class="page-foot__line">© <span data-year></span> GWAK MYEONG HUI</p>
+        </footer>
+      </article>
+
+      <article
+        class="page page--sub page--ex-detail"
+        id="exhibition-little-nightmares"
+        data-page="exhibition-little-nightmares"
+        hidden
+        aria-labelledby="ex-title-little-nightmares"
+      >
+        <nav class="page-top" aria-label="Site">
+          <a class="page-top__link" href="#landing" data-page-link data-page="landing">HOME</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link is-current" href="#exhibitions" data-page-link data-page="exhibitions" aria-current="page"
+            >EXHIBITIONS</a
+          >
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#cv" data-page-link data-page="cv">CV</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#contact" data-page-link data-page="contact">CONTACT</a>
+        </nav>
+        <div class="page__body page__body--ex-detail page__body--ex-detail--wide">
+          <p class="page__label">EXHIBITION</p>
+          <h1 class="ex-detail__title" id="ex-title-little-nightmares">Little Nightmares</h1>
+
+          <div class="ex-detail__content ex-detail__stack" lang="ko">
+            <!-- Poster: 2-1.jpg -->
+            <section class="ex-block" aria-labelledby="little-nightmares-poster">
+              <h2 class="ex-block__label" id="little-nightmares-poster">POSTER</h2>
+              <div class="ex-poster ex-poster--trim-sides">
+                <img
+                  src="2-1.jpg"
+                  alt="Little Nightmares — 포스터"
+                  loading="eager"
+                  decoding="async"
+                />
+              </div>
+            </section>
+
+            <!-- View: 2-2 … 2-18 — 캡션은 2-2 한 번만 -->
+            <section class="ex-block" aria-labelledby="little-nightmares-view">
+              <h2 class="ex-block__label" id="little-nightmares-view">VIEW</h2>
+              <ul class="ex-view">
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img
+                      src="2-2.jpg"
+                      alt="다음 챕터로 가는 길, 장지에 채색, 가변설치, 2023"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption class="ex-view__caption">
+                      다음 챕터로 가는 길, 장지에 채색, 가변설치, 2023
+                    </figcaption>
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="2-3.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="2-4.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="2-5.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="2-6.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="2-7.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="2-8.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="2-9.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="2-10.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="2-11.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="2-12.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="2-13.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="2-14.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="2-15.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="2-16.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="2-17.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="2-18.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+              </ul>
+            </section>
+
+            <section class="ex-block" aria-labelledby="little-nightmares-press">
+              <h2 class="ex-block__label" id="little-nightmares-press">PRESS &amp; LINKS</h2>
+              <ul class="ex-press">
+                <li class="ex-press__item ex-press__item--multilink">
+                  <span class="ex-press__type">News</span>
+                  <div class="ex-press__links">
+                    <a
+                      class="ex-press__link"
+                      href="https://www.yeongnam.com/web/view.php?key=20231110010001343"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      lang="ko"
+                      >영남일보 — 어울아트센터 곽명희 두 번째 개인전 ‘Little Nightmares’</a
+                    >
+                    <a
+                      class="ex-press__link"
+                      href="https://www.kyongbuk.co.kr/news/articleView.html?idxno=2145831"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      lang="ko"
+                      >경북일보 — 행복북구문화재단 어울아트센터 선정 신진작가 곽명희 개인전 개최</a
+                    >
+                  </div>
+                </li>
+                <li class="ex-press__item">
+                  <span class="ex-press__type">Blog</span>
+                  <a
+                    class="ex-press__link"
+                    href="https://blog.naver.com/bukguarts/223293341194"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    lang="ko"
+                    >행복북구문화재단 · 네이버 블로그</a
+                  >
+                </li>
+              </ul>
+            </section>
+          </div>
+
+          <p class="page__return">
+            <a class="home-back" href="#exhibitions" data-page-link data-page="exhibitions">← EXHIBITIONS</a>
+          </p>
+        </div>
+        <footer class="page-foot">
+          <p class="page-foot__line">© <span data-year></span> GWAK MYEONG HUI</p>
+        </footer>
+      </article>
+
+      <article
+        class="page page--sub page--ex-detail"
+        id="exhibition-lost-connection"
+        data-page="exhibition-lost-connection"
+        hidden
+        aria-labelledby="ex-title-lost-connection"
+      >
+        <nav class="page-top" aria-label="Site">
+          <a class="page-top__link" href="#landing" data-page-link data-page="landing">HOME</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link is-current" href="#exhibitions" data-page-link data-page="exhibitions" aria-current="page"
+            >EXHIBITIONS</a
+          >
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#cv" data-page-link data-page="cv">CV</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#contact" data-page-link data-page="contact">CONTACT</a>
+        </nav>
+        <div class="page__body page__body--ex-detail page__body--ex-detail--wide">
+          <p class="page__label">EXHIBITION</p>
+          <h1 class="ex-detail__title" id="ex-title-lost-connection">404: Lost Connection</h1>
+
+          <div class="ex-detail__content ex-detail__stack" lang="ko">
+            <!-- Poster: 3-1.png -->
+            <section class="ex-block" aria-labelledby="lost-connection-poster">
+              <h2 class="ex-block__label" id="lost-connection-poster">POSTER</h2>
+              <div class="ex-poster ex-poster--trim-sides">
+                <img
+                  src="3-1.png"
+                  alt="404: Lost Connection — 포스터"
+                  loading="eager"
+                  decoding="async"
+                />
+              </div>
+            </section>
+
+            <!-- View: 3-2 … 3-12 — 캡션 없음 (3-5·3-7·3-9·3-10은 PNG) -->
+            <section class="ex-block" aria-labelledby="lost-connection-view">
+              <h2 class="ex-block__label" id="lost-connection-view">VIEW</h2>
+              <ul class="ex-view">
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="3-2.JPG" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="3-3.JPG" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="3-4.JPG" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="3-5.png" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="3-6.JPG" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="3-7.png" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="3-8.JPG" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="3-9.png" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="3-10.png" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="3-11.JPG" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="3-12.JPG" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+              </ul>
+            </section>
+
+            <section class="ex-block" aria-labelledby="lost-connection-press">
+              <h2 class="ex-block__label" id="lost-connection-press">PRESS &amp; LINKS</h2>
+              <ul class="ex-press">
+                <li class="ex-press__item ex-press__item--multilink">
+                  <span class="ex-press__type">News</span>
+                  <div class="ex-press__links">
+                    <a
+                      class="ex-press__link"
+                      href="https://v.daum.net/v/20251117175310010"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      lang="ko"
+                      >경북매일(다음뉴스) — 곽명희 개인전 ‘404: Connection Lost’ 24일부터 토마갤러리</a
+                    >
+                    <a
+                      class="ex-press__link"
+                      href="https://www.imaeil.com/page/view/2025112611160949537"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      lang="ko"
+                      >매일신문 — 현대 사회 속 관계와 감정의 흐름을 탐색하다…곽명희 개인전 ‘404: Connection Lost’</a
+                    >
+                  </div>
+                </li>
+              </ul>
+            </section>
+          </div>
+
+          <p class="page__return">
+            <a class="home-back" href="#exhibitions" data-page-link data-page="exhibitions">← EXHIBITIONS</a>
+          </p>
+        </div>
+        <footer class="page-foot">
+          <p class="page-foot__line">© <span data-year></span> GWAK MYEONG HUI</p>
+        </footer>
+      </article>
+
+      <article
+        class="page page--sub page--ex-detail"
+        id="exhibition-mobility"
+        data-page="exhibition-mobility"
+        hidden
+        aria-labelledby="ex-title-mobility"
+      >
+        <nav class="page-top" aria-label="Site">
+          <a class="page-top__link" href="#landing" data-page-link data-page="landing">HOME</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link is-current" href="#exhibitions" data-page-link data-page="exhibitions" aria-current="page"
+            >EXHIBITIONS</a
+          >
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#cv" data-page-link data-page="cv">CV</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#contact" data-page-link data-page="contact">CONTACT</a>
+        </nav>
+        <div class="page__body page__body--ex-detail page__body--ex-detail--wide">
+          <p class="page__label">EXHIBITION</p>
+          <h1 class="ex-detail__title" id="ex-title-mobility">Mobility - Smart Young Art</h1>
+
+          <div class="ex-detail__content ex-detail__stack" lang="ko">
+            <section class="ex-block" aria-labelledby="mobility-poster">
+              <h2 class="ex-block__label" id="mobility-poster">POSTER</h2>
+              <div class="ex-poster ex-poster--trim-sides">
+                <img
+                  src="4-1.jpg"
+                  alt="Mobility – Smart Young Art — 포스터"
+                  loading="eager"
+                  decoding="async"
+                />
+              </div>
+            </section>
+
+            <section class="ex-block" aria-labelledby="mobility-view">
+              <h2 class="ex-block__label" id="mobility-view">VIEW</h2>
+              <ul class="ex-view">
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="4-2.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="4-3.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="4-5.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="4-6.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+              </ul>
+            </section>
+
+            <section class="ex-block" aria-labelledby="mobility-press">
+              <h2 class="ex-block__label" id="mobility-press">PRESS &amp; LINKS</h2>
+              <ul class="ex-press">
+                <li class="ex-press__item ex-press__item--multilink">
+                  <span class="ex-press__type">News</span>
+                  <div class="ex-press__links">
+                    <a
+                      class="ex-press__link"
+                      href="https://www.idaegu.co.kr/news/articleView.html?idxno=480402"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      lang="ko"
+                      >대구신문 — 디아프·청년미술프로젝트 대구엑스코 10일까지 행사</a
+                    >
+                    <a
+                      class="ex-press__link"
+                      href="https://www.imaeil.com/page/view/2024102218011574060"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      lang="ko"
+                      >매일신문 — 2024 청년미술프로젝트 ‘모빌리티-스마트 영 아트’ 개최</a
+                    >
+                    <a
+                      class="ex-press__link"
+                      href="https://www.dkilbo.com/news/articleView.html?idxno=468419"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      lang="ko"
+                      >대경일보 — 대구아트스퀘어 7일 막 오른다</a
+                    >
+                    <a
+                      class="ex-press__link"
+                      href="https://www.kyongbuk.co.kr/news/articleView.html?idxno=4023656"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      lang="ko"
+                      >경북일보 — 2024 청년미술프로젝트 ‘Mobility-Smart young Art2024’ 7일 개막</a
+                    >
+                    <a
+                      class="ex-press__link"
+                      href="https://www.idaegu.com/news/articleView.html?idxno=619355"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      lang="ko"
+                      >대구일보 — ‘2024청년미술프로젝트’ 개막…청년작가 13명의 ‘외침’</a
+                    >
+                    <a
+                      class="ex-press__link"
+                      href="https://dgmbc.com/NewsArticle/622113"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      lang="ko"
+                      >대구MBC — 청년 미술 프로젝트 ‘모빌리티-스마트 영 아트’, 11월 7일부터 열려</a
+                    >
+                  </div>
+                </li>
+              </ul>
+            </section>
+          </div>
+
+          <p class="page__return">
+            <a class="home-back" href="#exhibitions" data-page-link data-page="exhibitions">← EXHIBITIONS</a>
+          </p>
+        </div>
+        <footer class="page-foot">
+          <p class="page-foot__line">© <span data-year></span> GWAK MYEONG HUI</p>
+        </footer>
+      </article>
+
+      <article
+        class="page page--sub page--ex-detail"
+        id="exhibition-xiang-jian"
+        data-page="exhibition-xiang-jian"
+        hidden
+        aria-labelledby="ex-title-xiang-jian"
+      >
+        <nav class="page-top" aria-label="Site">
+          <a class="page-top__link" href="#landing" data-page-link data-page="landing">HOME</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link is-current" href="#exhibitions" data-page-link data-page="exhibitions" aria-current="page"
+            >EXHIBITIONS</a
+          >
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#cv" data-page-link data-page="cv">CV</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#contact" data-page-link data-page="contact">CONTACT</a>
+        </nav>
+        <div class="page__body page__body--ex-detail page__body--ex-detail--wide">
+          <p class="page__label">EXHIBITION</p>
+          <h1 class="ex-detail__title" id="ex-title-xiang-jian" lang="zh-Hans">相見</h1>
+
+          <div class="ex-detail__content ex-detail__stack">
+            <section class="ex-block" aria-labelledby="xiang-jian-poster">
+              <h2 class="ex-block__label" id="xiang-jian-poster">POSTER</h2>
+              <div class="ex-poster ex-poster--trim-sides">
+                <img
+                  src="5-1.png"
+                  alt="相見 — poster"
+                  loading="eager"
+                  decoding="async"
+                />
+              </div>
+            </section>
+
+            <section class="ex-block" aria-labelledby="xiang-jian-view">
+              <h2 class="ex-block__label" id="xiang-jian-view">VIEW</h2>
+              <ul class="ex-view">
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="5-2.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="5-3.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="5-4.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="5-5.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+              </ul>
+            </section>
+          </div>
+
+          <p class="page__return">
+            <a class="home-back" href="#exhibitions" data-page-link data-page="exhibitions">← EXHIBITIONS</a>
+          </p>
+        </div>
+        <footer class="page-foot">
+          <p class="page-foot__line">© <span data-year></span> GWAK MYEONG HUI</p>
+        </footer>
+      </article>
+
+      <article
+        class="page page--sub page--ex-detail"
+        id="exhibition-a-moment"
+        data-page="exhibition-a-moment"
+        hidden
+        aria-labelledby="ex-title-a-moment"
+      >
+        <nav class="page-top" aria-label="Site">
+          <a class="page-top__link" href="#landing" data-page-link data-page="landing">HOME</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link is-current" href="#exhibitions" data-page-link data-page="exhibitions" aria-current="page"
+            >EXHIBITIONS</a
+          >
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#cv" data-page-link data-page="cv">CV</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#contact" data-page-link data-page="contact">CONTACT</a>
+        </nav>
+        <div class="page__body page__body--ex-detail page__body--ex-detail--wide">
+          <p class="page__label">EXHIBITION</p>
+          <h1 class="ex-detail__title" id="ex-title-a-moment" lang="ko">A Moment: 마주하는 순간에 대하여</h1>
+
+          <div class="ex-detail__content ex-detail__stack" lang="ko">
+            <section class="ex-block" aria-labelledby="a-moment-poster">
+              <h2 class="ex-block__label" id="a-moment-poster">POSTER</h2>
+              <div class="ex-poster ex-poster--trim-sides">
+                <img
+                  src="6-1.jpg"
+                  alt="A Moment: 마주하는 순간에 대하여 — 포스터"
+                  loading="eager"
+                  decoding="async"
+                />
+              </div>
+            </section>
+
+            <!-- VIEW: 캡션은 6-2 아래 한 번만 -->
+            <section class="ex-block" aria-labelledby="a-moment-view">
+              <h2 class="ex-block__label" id="a-moment-view">VIEW</h2>
+              <ul class="ex-view">
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img
+                      src="6-2.jpg"
+                      alt="??의 우물, 장지에 채색, 가변설치, 2024"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption class="ex-view__caption">??의 우물, 장지에 채색, 가변설치, 2024</figcaption>
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="6-3.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="6-4.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="6-5.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="6-6.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+              </ul>
+            </section>
+
+            <section class="ex-block" aria-labelledby="a-moment-press">
+              <h2 class="ex-block__label" id="a-moment-press">PRESS &amp; LINKS</h2>
+              <ul class="ex-press">
+                <li class="ex-press__item ex-press__item--multilink">
+                  <span class="ex-press__type">News</span>
+                  <div class="ex-press__links">
+                    <a
+                      class="ex-press__link"
+                      href="https://www.idaegu.com/news/articleView.html?idxno=615051"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      lang="ko"
+                      >대구일보 — 청년작가 단체전 ‘The Moment : 마주하는 순간에 대하여’展</a
+                    >
+                    <a
+                      class="ex-press__link"
+                      href="https://www.imaeil.com/page/view/2024090212583989207"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      lang="ko"
+                      >매일신문 — 대구아트웨이, 청년작가 단체전 ‘더 모먼트: 마주하는 순간에 대하여’</a
+                    >
+                  </div>
+                </li>
+                <li class="ex-press__item">
+                  <span class="ex-press__type" lang="ko">웹사이트</span>
+                  <a
+                    class="ex-press__link"
+                    href="https://www.arthub.co.kr/m/board/new_view.html?No=52286"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    lang="ko"
+                    >아트허브</a
+                  >
+                </li>
+              </ul>
+            </section>
+          </div>
+
+          <p class="page__return">
+            <a class="home-back" href="#exhibitions" data-page-link data-page="exhibitions">← EXHIBITIONS</a>
+          </p>
+        </div>
+        <footer class="page-foot">
+          <p class="page-foot__line">© <span data-year></span> GWAK MYEONG HUI</p>
+        </footer>
+      </article>
+
+      <article
+        class="page page--sub page--ex-detail"
+        id="exhibition-art-fine-thank-you"
+        data-page="exhibition-art-fine-thank-you"
+        hidden
+        aria-labelledby="ex-title-art-fine"
+      >
+        <nav class="page-top" aria-label="Site">
+          <a class="page-top__link" href="#landing" data-page-link data-page="landing">HOME</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link is-current" href="#exhibitions" data-page-link data-page="exhibitions" aria-current="page"
+            >EXHIBITIONS</a
+          >
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#cv" data-page-link data-page="cv">CV</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#contact" data-page-link data-page="contact">CONTACT</a>
+        </nav>
+        <div class="page__body page__body--ex-detail page__body--ex-detail--wide">
+          <p class="page__label">EXHIBITION</p>
+          <h1 class="ex-detail__title" id="ex-title-art-fine">ART FINE THANK YOU</h1>
+
+          <div class="ex-detail__content ex-detail__stack" lang="ko">
+            <section class="ex-block" aria-labelledby="art-fine-poster">
+              <h2 class="ex-block__label" id="art-fine-poster">POSTER</h2>
+              <div class="ex-poster ex-poster--trim-sides">
+                <img
+                  src="7-1.jpg"
+                  alt="ART FINE THANK YOU — 포스터"
+                  loading="eager"
+                  decoding="async"
+                />
+              </div>
+            </section>
+
+            <!-- VIEW: 캡션은 7-2 아래 한 번만 -->
+            <section class="ex-block" aria-labelledby="art-fine-view">
+              <h2 class="ex-block__label" id="art-fine-view">VIEW</h2>
+              <ul class="ex-view">
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img
+                      src="7-2.jpg"
+                      alt="유메닛키, 순지에 채색, 가변설치, 2023"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption class="ex-view__caption">유메닛키, 순지에 채색, 가변설치, 2023</figcaption>
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img src="7-3.jpg" alt="" loading="lazy" decoding="async" />
+                  </figure>
+                </li>
+              </ul>
+            </section>
+
+            <section class="ex-block" aria-labelledby="art-fine-press">
+              <h2 class="ex-block__label" id="art-fine-press">PRESS &amp; LINKS</h2>
+              <ul class="ex-press">
+                <li class="ex-press__item">
+                  <span class="ex-press__type">News</span>
+                  <a
+                    class="ex-press__link"
+                    href="https://www.imaeil.com/page/view/2023110318232868561"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    lang="ko"
+                    >매일신문 — [11월 6일~12일] 이번주 대구 전시 모아보기 · 경북대 미술학과 ‘아트 파인 땡큐’</a
+                  >
+                </li>
+              </ul>
+            </section>
+          </div>
+
+          <p class="page__return">
+            <a class="home-back" href="#exhibitions" data-page-link data-page="exhibitions">← EXHIBITIONS</a>
+          </p>
+        </div>
+        <footer class="page-foot">
+          <p class="page-foot__line">© <span data-year></span> GWAK MYEONG HUI</p>
+        </footer>
+      </article>
+
+      <article
+        class="page page--sub page--ex-detail"
+        id="exhibition-pandemic-dystopia"
+        data-page="exhibition-pandemic-dystopia"
+        hidden
+        aria-labelledby="ex-title-pandemic"
+      >
+        <nav class="page-top" aria-label="Site">
+          <a class="page-top__link" href="#landing" data-page-link data-page="landing">HOME</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link is-current" href="#exhibitions" data-page-link data-page="exhibitions" aria-current="page"
+            >EXHIBITIONS</a
+          >
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#cv" data-page-link data-page="cv">CV</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#contact" data-page-link data-page="contact">CONTACT</a>
+        </nav>
+        <div class="page__body page__body--ex-detail page__body--ex-detail--wide">
+          <p class="page__label">EXHIBITION</p>
+          <h1 class="ex-detail__title" id="ex-title-pandemic">Pandemic: dystopia</h1>
+
+          <div class="ex-detail__content ex-detail__stack" lang="ko">
+            <!-- Poster: 8-7.jpg (same folder as index.html) -->
+            <section class="ex-block" aria-labelledby="pandemic-poster">
+              <h2 class="ex-block__label" id="pandemic-poster">POSTER</h2>
+              <div class="ex-poster ex-poster--trim-sides">
+                <img
+                  src="8-7.jpg"
+                  alt="Pandemic: dystopia — poster"
+                  loading="eager"
+                  decoding="async"
+                />
+              </div>
+            </section>
+
+            <!-- View: 8-1 … 8-6 — 한 줄 캡션 -->
+            <section class="ex-block" aria-labelledby="pandemic-view">
+              <h2 class="ex-block__label" id="pandemic-view">VIEW</h2>
+              <ul class="ex-view">
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img
+                      src="8-1.jpg"
+                      alt="개화, 천에 자수, 가변설치, 2022"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption class="ex-view__caption">개화, 천에 자수, 가변설치, 2022</figcaption>
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img
+                      src="8-2.jpg"
+                      alt="개화, 천에 자수, 가변설치, 2022"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption class="ex-view__caption">개화, 천에 자수, 가변설치, 2022</figcaption>
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img
+                      src="8-3.jpg"
+                      alt="개화, 천에 자수, 가변설치, 2022"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption class="ex-view__caption">개화, 천에 자수, 가변설치, 2022</figcaption>
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img
+                      src="8-4.jpg"
+                      alt="개화, 천에 자수, 가변설치, 2022"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption class="ex-view__caption">개화, 천에 자수, 가변설치, 2022</figcaption>
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img
+                      src="8-5.jpg"
+                      alt="개화, 모니터 설치, 1분 애니메이션, 2022"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption class="ex-view__caption">개화, 모니터 설치, 1분 애니메이션, 2022</figcaption>
+                  </figure>
+                </li>
+                <li class="ex-view__item">
+                  <figure class="ex-view__fig">
+                    <img
+                      src="8-6.jpg"
+                      alt="개화, 모니터 설치, 1분 애니메이션, 2022"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption class="ex-view__caption">개화, 모니터 설치, 1분 애니메이션, 2022</figcaption>
+                  </figure>
+                </li>
+              </ul>
+            </section>
+
+            <!-- Press / promo links -->
+            <section class="ex-block" aria-labelledby="pandemic-press">
+              <h2 class="ex-block__label" id="pandemic-press">PRESS &amp; LINKS</h2>
+              <ul class="ex-press">
+                <li class="ex-press__item">
+                  <span class="ex-press__type">Interview</span>
+                  <a
+                    class="ex-press__link"
+                    href="https://www.youtube.com/watch?v=wjb28U6YyuY&amp;t=190s"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    lang="ko"
+                    >YouTube — 전시 인터뷰 영상</a
+                  >
+                </li>
+                <li class="ex-press__item">
+                  <span class="ex-press__type">News</span>
+                  <a
+                    class="ex-press__link"
+                    href="https://www.imaeil.com/page/view/2022080815420425006"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    lang="ko"
+                    >매일신문 — 「팬데믹 세대 청년들의 깊은 고민…청년기획공모전 ‘Z to A’ 2부 전시」</a
+                  >
+                </li>
+                <li class="ex-press__item ex-press__item--blog">
+                  <span class="ex-press__type">Blog</span>
+                  <div class="ex-press__links">
+                    <a
+                      class="ex-press__link"
+                      href="https://blog.naver.com/bukguarts/222864661578"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      lang="ko"
+                      >행복북구문화재단 · 네이버 블로그</a
+                    >
+                    <a
+                      class="ex-press__link"
+                      href="https://blog.naver.com/buk_daegu/222851406897"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      lang="ko"
+                      >대구광역시 북구 공식 · 네이버 블로그</a
+                    >
+                  </div>
+                </li>
+              </ul>
+            </section>
+          </div>
+
+          <p class="page__return">
+            <a class="home-back" href="#exhibitions" data-page-link data-page="exhibitions">← EXHIBITIONS</a>
+          </p>
+        </div>
+        <footer class="page-foot">
+          <p class="page-foot__line">© <span data-year></span> GWAK MYEONG HUI</p>
+        </footer>
+      </article>
+
+      <!-- CV -->
+      <article class="page page--sub" id="cv" data-page="cv" hidden aria-labelledby="cv-label">
+        <nav class="page-top" aria-label="Site">
+          <a class="page-top__link" href="#landing" data-page-link data-page="landing">HOME</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#exhibitions" data-page-link data-page="exhibitions"
+            >EXHIBITIONS</a
+          >
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link is-current" href="#cv" data-page-link data-page="cv" aria-current="page"
+            >CV</a
+          >
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#contact" data-page-link data-page="contact">CONTACT</a>
+        </nav>
+        <div class="page__body page__body--cv">
+          <p class="page__label" id="cv-label">CV</p>
+
+          <div class="cv" lang="ko">
+            <section class="cv-block" aria-labelledby="cv-edu">
+              <h2 class="cv-block__label" id="cv-edu">EDUCATION</h2>
+              <ul class="cv-list cv-list--dated">
+                <li>
+                  <span class="cv-list__year">2023 ~</span> 경북대학교 일반대학원 미술학과 석사
+                </li>
+                <li>
+                  <span class="cv-list__year">2023</span> 경북대학교 미술학과 학사 졸업
+                </li>
+              </ul>
+            </section>
+
+            <section class="cv-block" aria-labelledby="cv-solo">
+              <h2 class="cv-block__label" id="cv-solo">SOLO EXHIBITIONS</h2>
+              <ul class="cv-list cv-list--dated">
+                <li><span class="cv-list__year">2025</span> Crack — 봉산문화회관, 대구</li>
+                <li><span class="cv-list__year">2025</span> 404: Lost Connection — 토마갤러리, 대구</li>
+                <li><span class="cv-list__year">2023</span> Le Vide: 존재하지 않는 세계 — 대구아트웨이, 대구</li>
+                <li><span class="cv-list__year">2023</span> Little Nightmares — 어울아트센터, 대구</li>
+              </ul>
+            </section>
+
+            <section class="cv-block" aria-labelledby="cv-group">
+              <h2 class="cv-block__label" id="cv-group">GROUP EXHIBITIONS</h2>
+              <ul class="cv-list cv-list--dated">
+                <li><span class="cv-list__year">2026</span> AI 시대의 필묵 — 한벽원미술관, 서울</li>
+                <li><span class="cv-list__year">2025</span> 틈: 사이의 경계 — 디아크 문화관, 대구</li>
+                <li><span class="cv-list__year">2024</span> 순전한 미술작품 part 2 — 갤러리사이, 서울</li>
+                <li><span class="cv-list__year">2024</span> 相見 — cang미술관, 중국 항저우</li>
+                <li><span class="cv-list__year">2024</span> A Moment: 마주하는 순간에 대하여 — 대구아트웨이, 대구</li>
+                <li><span class="cv-list__year">2024</span> Mobility – Smart Young Art — EXCO, 대구</li>
+                <li><span class="cv-list__year">2023</span> fresh 876 — 보나갤러리, 대구</li>
+                <li><span class="cv-list__year">2023</span> re-form — 경북대학교 중앙도서관, 대구</li>
+                <li><span class="cv-list__year">2023</span> ART FINE THANK YOU — 갤러리오모크, 칠곡</li>
+                <li><span class="cv-list__year">2023</span> 유망신인작가 초대전 — 갤러리수성, 대구</li>
+                <li><span class="cv-list__year">2022</span> Pandemic: dystopia — 청문당, 대구</li>
+                <li><span class="cv-list__year">2022</span> 불안한 관계 — 수창청춘맨숀, 대구</li>
+                <li><span class="cv-list__year">2022</span> 젊음의 향연 — 대구예술발전소, 대구</li>
+              </ul>
+            </section>
+          </div>
+
+          <p class="page__return">
+            <a
+              class="home-back"
+              href="#landing"
+              data-page-link
+              data-page="landing"
+              aria-label="Back to home"
+              >← BACK TO HOME</a
+            >
+          </p>
+        </div>
+        <footer class="page-foot">
+          <p class="page-foot__line">© <span data-year></span> GWAK MYEONG HUI</p>
+        </footer>
+      </article>
+
+      <!-- CONTACT -->
+      <article class="page page--sub" id="contact" data-page="contact" hidden aria-labelledby="contact-label">
+        <nav class="page-top" aria-label="Site">
+          <a class="page-top__link" href="#landing" data-page-link data-page="landing">HOME</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#exhibitions" data-page-link data-page="exhibitions">EXHIBITIONS</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a class="page-top__link" href="#cv" data-page-link data-page="cv">CV</a>
+          <span class="page-top__sep" aria-hidden="true">·</span>
+          <a
+            class="page-top__link is-current"
+            href="#contact"
+            data-page-link
+            data-page="contact"
+            aria-current="page"
+            >CONTACT</a
+          >
+        </nav>
+        <div class="page__body page__body--contact">
+          <p class="page__label" id="contact-label">CONTACT</p>
+          <div class="contact-lines">
+            <p class="contact-lines__row">
+              <span class="contact-lines__label">Email</span>
+              <span class="contact-lines__value">
+                <a class="contact-lines__link" href="mailto:ming0ya@naver.com" lang="ko"
+                  >문의 메일 — ming0ya@naver.com</a
+                >
+                <span class="contact-lines__actions">
+                  <button type="button" class="contact-lines__btn" data-copy-email aria-label="이메일 주소 복사">
+                    복사
+                  </button>
+                  <a
+                    class="contact-lines__btn contact-lines__btn--link"
+                    href="https://mail.naver.com/v2/new?to=ming0ya%40naver.com"
+                    target="_blank"
+                    rel="noopener"
+                    lang="ko"
+                    >네이버 메일로 쓰기</a
+                  >
+                </span>
+                <span class="contact-lines__hint" data-copy-hint hidden aria-live="polite"></span>
+              </span>
+            </p>
+            <p class="contact-lines__row">
+              <span class="contact-lines__label">Instagram</span>
+              <a
+                class="contact-lines__link"
+                href="https://www.instagram.com/light.o.art?igsh=MTB0Z3czdHUxZGNheg%3D%3D&utm_source=qr"
+                target="_blank"
+                rel="noopener"
+                lang="ko"
+                >인스타그램 프로필 — light.o.art</a
+              >
+            </p>
+          </div>
+          <p class="page__return">
+            <a class="home-back" href="#landing" data-page-link data-page="landing" aria-label="Back to home"
+              >← BACK TO HOME</a
+            >
+          </p>
+        </div>
+        <footer class="page-foot">
+          <p class="page-foot__line">© <span data-year></span> GWAK MYEONG HUI</p>
+        </footer>
+      </article>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
