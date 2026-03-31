@@ -401,6 +401,52 @@ body {
   white-space: nowrap;
 }
 
+.cv-list--year-groups {
+  gap: 1.1rem;
+}
+
+.cv-year-group {
+  display: grid;
+  grid-template-columns: minmax(2.75rem, 4.5rem) minmax(0, 1fr);
+  gap: 0.65rem 1rem;
+  align-items: start;
+}
+
+.cv-year-group__year {
+  font-family: var(--font);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--gray);
+  white-space: nowrap;
+  padding-top: 0.15rem;
+}
+
+.cv-year-group__items {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.cv-year-group__items > li {
+  padding-left: 0;
+  border-left: none;
+}
+
+@media (max-width: 520px) {
+  .cv-year-group {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+  .cv-year-group__year {
+    display: block;
+    margin-bottom: 0.25rem;
+  }
+}
+
 /* ——— Exhibitions: card grid + detail ——— */
 .page__body--ex {
   max-width: 52rem;
@@ -520,6 +566,22 @@ body {
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--gray);
+}
+
+.ex-statement {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.88);
+  letter-spacing: 0.02em;
+}
+
+.ex-statement p {
+  margin: 0 0 1rem;
+}
+
+.ex-statement p:last-child {
+  margin-bottom: 0;
 }
 
 /* Poster: optional light crop of side letterboxing — lower --ex-poster-scale-x = less clipping */

@@ -7,6 +7,7 @@
     "exhibition-le-vide",
     "exhibition-little-nightmares",
     "exhibition-lost-connection",
+    "exhibition-crack",
     "exhibition-mobility",
     "exhibition-xiang-jian",
     "exhibition-a-moment",
@@ -170,7 +171,7 @@
         '<p class="ex-img-fallback__path">요청한 경로: <code></code></p>' +
         '<p class="ex-img-fallback__hint">' +
         "<strong>index.html</strong>과 같은 폴더(HOME)에 해당 전시 이미지 파일이 있어야 합니다.<br />" +
-        "예: 팬데믹 <code>8-7.jpg</code>·<code>8-1.jpg</code>~<code>8-6.jpg</code>, Le Vide <code>1-1.jpg</code>·<code>1-2.jpg</code>~<code>1-8.jpg</code>·<code>1-11.jpg</code>·<code>1-12.jpg</code>, Little Nightmares <code>2-1.jpg</code>·<code>2-2.jpg</code>~<code>2-18.jpg</code>, 404 <code>3-1.png</code>·<code>3-2.JPG</code>, Mobility <code>4-1.jpg</code>·<code>4-2.jpg</code>·<code>4-3.jpg</code>·<code>4-5.jpg</code>·<code>4-6.jpg</code>, 相見 <code>5-1.png</code>·<code>5-2.jpg</code>~<code>5-5.jpg</code>, A Moment <code>6-1.jpg</code>·<code>6-2.jpg</code>~<code>6-6.jpg</code>, ART FINE <code>7-1.jpg</code>·<code>7-2.jpg</code>~<code>7-3.jpg</code> 등.<br />" +
+        "예: 팬데믹 <code>8-7.jpg</code>·<code>8-1.jpg</code>~<code>8-6.jpg</code>, Le Vide <code>1-1.jpg</code>·<code>1-2.jpg</code>~<code>1-8.jpg</code>·<code>1-11.jpg</code>·<code>1-12.jpg</code>, Little Nightmares <code>2-1.jpg</code>·<code>2-2.jpg</code>~<code>2-18.jpg</code>, 404 <code>3-1.png</code>·<code>3-2.JPG</code>, Crack <code>9-1.png</code>·<code>9-2.jpg</code>~<code>9-10.jpg</code>, Mobility <code>4-1.jpg</code>·<code>4-2.jpg</code>·<code>4-3.jpg</code>·<code>4-5.jpg</code>·<code>4-6.jpg</code>, 相見 <code>5-1.png</code>·<code>5-2.jpg</code>~<code>5-5.jpg</code>, A Moment <code>6-1.jpg</code>·<code>6-2.jpg</code>~<code>6-6.jpg</code>, ART FINE <code>7-1.jpg</code>·<code>7-2.jpg</code>~<code>7-3.jpg</code> 등.<br />" +
         "VS Code는 <strong>HOME 폴더</strong>를 연 뒤 Live Server로 여세요 (상위 폴더만 열면 경로가 어긋날 수 있습니다)." +
         "</p>";
       const pathCode = box.querySelector(".ex-img-fallback__path code");
