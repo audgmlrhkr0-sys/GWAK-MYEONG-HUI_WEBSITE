@@ -568,6 +568,18 @@ body {
   color: var(--gray);
 }
 
+.ex-block__label--work {
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  text-transform: none;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.ex-block__label--work[lang="ja"] {
+  font-family: "Noto Sans JP", "Noto Sans KR", sans-serif;
+  letter-spacing: 0.06em;
+}
+
 .ex-statement {
   margin: 0;
   font-size: 0.8125rem;

@@ -39,4 +39,9 @@
   7-1.jpg   ← 포스터
   7-2.jpg, 7-3.jpg ← VIEW (캡션은 7-2 아래 한 번만: 유메닛키, 순지에 채색, 가변설치, 2023)
 
+[ PROJECTS · 2026 K-Art ]
+  2026/CALL/1.png … 2026/CALL/6.png   ← CALL
+  2026/GAME/1.png … 2026/GAME/7.png   ← Dream Forest
+  2026/PAD/1.png … 2026/PAD/5.png     ← 怪異症候群
+
 ※ VS Code에서 HOME 폴더를 연 뒤 Live Server로 여세요.

@@ -13,12 +13,14 @@
     "exhibition-a-moment",
     "exhibition-art-fine-thank-you",
     "exhibition-pandemic-dystopia",
+    "projects",
+    "project-2026-k-art",
   ]);
 
   const landing = document.querySelector("[data-landing]");
   const nameTrigger = document.getElementById("nameTrigger");
   const primaryNav = document.querySelector("[data-primary-nav]");
-  const pages = Array.from(document.querySelectorAll("[data-page]"));
+  const pages = Array.from(document.querySelectorAll(".page[data-page]"));
   const pageLinks = document.querySelectorAll("[data-page-link]");
 
   document.querySelectorAll("[data-year]").forEach((el) => {
